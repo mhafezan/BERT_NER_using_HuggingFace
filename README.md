@@ -79,5 +79,3 @@ Key characteristics:
 | **AVG / Total** | **0.9065** | **0.9209** | **0.9135** |
 
 ---
-
-## Repository Structure
